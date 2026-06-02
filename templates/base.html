@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Lives Gym</title>
+
+    <!-- Favicon -->
+
+    <link
+    rel="icon"
+
+    href="{{ url_for(
+    'static',
+    filename='images/logo/logo.jpg'
+    ) }}">
+
+    <!-- SEO -->
+
+    <meta
+    name="description"
+
+    content="Gimnasio Lives Gym en Quilmaná, Cañete. Entrenamiento, disciplina y transformación física.">
+
+    <meta
+    name="keywords"
+
+    content="gym, gimnasio, Lives Gym, Quilmaná, Cañete, fitness, entrenamiento">
+
+    <meta
+    name="author"
+
+    content="Lives Gym">
+
+    <!-- Open Graph -->
+
+    <meta
+    property="og:title"
+
+    content="Lives Gym">
+
+    <meta
+    property="og:description"
+
+    content="Entrena. Evoluciona. Supera tus límites.">
+
+    <meta
+    property="og:type"
+
+    content="website">
+
+    <!-- CSS -->
+
+    <link
+    rel="stylesheet"
+
+    href="{{ url_for(
+    'static',
+    filename='css/styles.css'
+    ) }}">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <!-- Logo -->
+
+        <img
+
+        src="{{ url_for(
+        'static',
+        filename='images/logo/logo.jpg'
+        ) }}"
+
+        alt="Lives Gym"
+
+        class="logo">
+
+
+        <!-- Hamburguesa -->
+
+        <button class="menu-btn">
+
+            ☰
+
+        </button>
+
+
+        <!-- Links -->
+
+        <div class="nav-links">
+
+            <a href="/">Inicio</a>
+
+            <a href="/planes">Planes</a>
+
+            <a href="/contacto">Contacto</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- BOTÓN WHATSAPP -->
+
+    <a
+
+    href="https://wa.me/51999999999"
+
+    target="_blank"
+
+    class="whatsapp-btn">
+
+        💬
+
+    </a>
+
+
+    <!-- CONTENIDO -->
+
+    <main>
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+
+                <h3>Lives Gym</h3>
+
+                <p>
+
+                    Disciplina, fuerza y transformación.
+
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>Ubicación</h4>
+
+                <p>
+
+                    Quilmaná — Cañete — Perú
+
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <h4>Horarios</h4>
+
+                <p>
+
+                    Lun — Sab
+
+                    6:00 AM — 10:00 PM
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="copyright">
+
+            © 2026 Lives Gym
+
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script
+    src="{{ url_for(
+    'static',
+    filename='js/navbar.js'
+    ) }}">
+    </script>
+
+    <script
+    src="{{ url_for(
+    'static',
+    filename='js/counter.js'
+    ) }}">
+    </script>
+
+    <script
+    src="{{ url_for(
+    'static',
+    filename='js/scrollEffects.js'
+    ) }}">
+    </script>
+
+    <script
+    src="{{ url_for(
+    'static',
+    filename='js/loader.js'
+    ) }}">
+    </script>
+
+</body>
+
+<!-- ============================================== -->
+<!--                LOADING SCREEN                  -->
+<!-- ============================================== -->
+
+<div id="loader">
+
+    <div class="loader-content">
+
+        LIVES GYM
+
+    </div>
+
+</div>
+
+</html>

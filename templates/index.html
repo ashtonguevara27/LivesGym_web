@@ -1,0 +1,355 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="hero reveal">
+
+    <div class="hero-content">
+
+        <h1>FORJA TU MEJOR VERSIÓN</h1>
+
+        <p>
+            Entrena con disciplina, supera tus límites
+            y transforma tu cuerpo en Lives Gym.
+        </p>
+
+        <a href="/planes" class="btn-hero">
+            Ver Planes
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ============================================== -->
+<!--                GYM STATS                       -->
+<!-- ============================================== -->
+
+<section class="stats reveal">
+
+    <div class="stat-card">
+
+        <h2 class="counter" data-target="500">
+            0
+        </h2>
+
+        <p>Miembros Activos</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <h2 class="counter" data-target="12">
+            0
+        </h2>
+
+        <p>Máquinas Premium</p>
+
+    </div>
+
+
+    <div class="stat-card">
+
+        <h2 class="counter" data-target="5">
+            0
+        </h2>
+
+        <p>Años Transformando Vidas</p>
+
+    </div>
+
+</section>
+
+<!-- ============================================== -->
+<!--                    PLANES                       -->
+<!-- ============================================== -->
+
+<section class="plans reveal">
+
+    <h2>NUESTROS PLANES</h2>
+
+    <div class="plans-container">
+
+        <div class="plan-card">
+
+            <h3>Mensual</h3>
+
+            <p class="price">
+                S/ 70
+            </p>
+
+            <p>
+                Acceso completo al gimnasio.
+            </p>
+
+            <button>
+                Empezar
+            </button>
+
+        </div>
+
+
+        <div class="plan-card featured reveal">
+
+            <h3>Trimestral</h3>
+
+            <p class="price">
+                S/ 180
+            </p>
+
+            <p>
+                Más ahorro + entrenamiento continuo.
+            </p>
+
+            <button>
+                Elegir
+            </button>
+
+        </div>
+
+
+        <div class="plan-card reveal">
+
+            <h3>Premium</h3>
+
+            <p class="price">
+                S/ 300
+            </p>
+
+            <p>
+                Beneficios exclusivos + asesoría.
+            </p>
+
+            <button>
+                Ir Premium
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================================== -->
+<!--              TRANSFORMACIONES                  -->
+<!-- ============================================== -->
+
+<section class="transformations">
+
+    <h2 class="reveal">
+
+        TRANSFORMACIONES REALES
+
+    </h2>
+
+    <div class="transform-container">
+
+        <div class="transform-card reveal">
+
+            <img
+            src="{{ url_for(
+            'static',
+
+            filename=
+            'images/gallery/user1.jpg'
+            ) }}"
+
+            alt="Transformación 1">
+
+            <h3>
+
+                Cambio físico notable
+
+            </h3>
+
+            <p>
+
+                Disciplina + constancia +
+                entrenamiento.
+
+            </p>
+
+        </div>
+
+
+        <div class="transform-card reveal">
+
+            <img
+            src="{{ url_for(
+            'static',
+
+            filename=
+            'images/gallery/user2.jpg'
+            ) }}"
+
+            alt="Transformación 2">
+
+            <h3>
+
+                Evolución real
+
+            </h3>
+
+            <p>
+
+                Progreso medible y sostenible.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================================== -->
+<!--                  CONTACTO                      -->
+<!-- ============================================== -->
+
+<section class="contact-section">
+
+    <h2 class="reveal">
+
+        CONTÁCTANOS
+
+    </h2>
+
+
+    <div class="contact-container">
+
+        <div class="contact-info reveal">
+
+            <h3>
+
+                Lives Gym
+
+            </h3>
+
+            <p>
+
+                📍 Quilmaná — Cañete — Perú
+
+            </p>
+
+            <p>
+
+                📞 +51 999 999 999
+
+            </p>
+
+            <p>
+
+                ✉️ contacto@livesgym.com
+
+            </p>
+
+        </div>
+
+
+        <div class="map-container reveal">
+
+            <iframe
+
+            src="https://www.google.com/maps?q=Quilmaná+Cañete+Perú&output=embed"
+
+            loading="lazy">
+
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================================== -->
+<!--                 TESTIMONIOS                    -->
+<!-- ============================================== -->
+
+<section class="testimonials">
+
+    <h2 class="reveal">
+
+        LO QUE DICEN NUESTROS CLIENTES
+
+    </h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card reveal">
+
+            <h3>
+
+                ⭐⭐⭐⭐⭐
+
+            </h3>
+
+            <p>
+
+                “Excelente ambiente, muy buenas
+                máquinas y gran disciplina.”
+
+            </p>
+
+            <span>
+
+                — Carlos M.
+
+            </span>
+
+        </div>
+
+
+        <div class="testimonial-card reveal">
+
+            <h3>
+
+                ⭐⭐⭐⭐⭐
+
+            </h3>
+
+            <p>
+
+                “Mi progreso físico cambió muchísimo
+                desde que entreno aquí.”
+
+            </p>
+
+            <span>
+
+                — Andrea R.
+
+            </span>
+
+        </div>
+
+
+        <div class="testimonial-card reveal">
+
+            <h3>
+
+                ⭐⭐⭐⭐⭐
+
+            </h3>
+
+            <p>
+
+                “Buen trato, motivación constante
+                y ambiente serio para entrenar.”
+
+            </p>
+
+            <span>
+
+                — Luis P.
+
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
