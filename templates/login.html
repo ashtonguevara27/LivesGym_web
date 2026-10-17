@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="contact-form-section reveal">
+
+    <h1>
+        INICIAR SESIÓN
+    </h1>
+
+    <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <input
+        type="email"
+        name="correo"
+        placeholder="Correo"
+        required>
+
+        <input
+        type="password"
+        name="password"
+        placeholder="Contraseña"
+        required>
+
+        <button type="submit">
+            Entrar
+        </button>
+
+    </form>
+
+    <p class="auth-switch">
+        ¿No tienes cuenta?
+        <a href="{{ url_for('auth.registro') }}">Regístrate aquí</a>
+    </p>
+
+</section>
+
+{% endblock %}

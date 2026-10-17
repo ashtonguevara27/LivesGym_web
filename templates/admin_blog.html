@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="admin-section reveal">
+
+    <h1>ADMIN — BLOG</h1>
+
+    <a href="{{ url_for('blog.admin_blog_nuevo') }}" class="btn-hero">+ Nueva publicación</a>
+
+    <table class="admin-table">
+
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Fecha</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            {% for publicacion in publicaciones %}
+
+            <tr>
+                <td>{{ publicacion.titulo }}</td>
+
+                <td>{{ publicacion.fecha.strftime('%d/%m/%Y') }}</td>
+
+                <td class="admin-actions">
+
+                    <a href="{{ url_for('blog.admin_blog_editar', publicacion_id=publicacion.id) }}">Editar</a>
+
+                    <form method="POST" action="{{ url_for('blog.admin_blog_eliminar', publicacion_id=publicacion.id) }}">
+                        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                        <button type="submit" onclick="return confirm('¿Eliminar esta publicación?');">Eliminar</button>
+                    </form>
+
+                </td>
+            </tr>
+
+            {% endfor %}
+
+        </tbody>
+
+    </table>
+
+</section>
+
+{% endblock %}

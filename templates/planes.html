@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="plans reveal">
+
+    <h2>NUESTROS PLANES</h2>
+
+    <div class="plans-container">
+
+        {% for plan in planes %}
+
+        <div class="plan-card {% if plan.destacado %}featured{% endif %} reveal">
+
+            <h3>{{ plan.nombre }}</h3>
+
+            <p class="price">
+                S/ {{ plan.precio }}
+            </p>
+
+            <p>
+                {{ plan.descripcion }}
+            </p>
+
+            <a href="{{ url_for('public.pago', plan_id=plan.id) }}">
+                Suscribirme
+            </a>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

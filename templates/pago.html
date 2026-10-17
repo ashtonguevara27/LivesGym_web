@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="checkout-section reveal">
+
+    <h1>CONFIRMAR PLAN</h1>
+
+    <div class="checkout-card">
+
+        <h3>{{ plan.nombre }}</h3>
+
+        <p class="price">S/ {{ plan.precio }}</p>
+
+        <p>{{ plan.descripcion }}</p>
+
+        <div class="checkout-notice">
+
+            <p>
+                El pago en línea estará disponible muy pronto.
+                Mientras tanto, escríbenos por WhatsApp para activar
+                tu plan al instante.
+            </p>
+
+            <a href="https://wa.me/51999999999" target="_blank" class="btn-hero">
+                Activar por WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

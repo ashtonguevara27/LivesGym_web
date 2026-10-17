@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="account-section reveal">
+
+    <h1>MI CUENTA</h1>
+
+    <div class="account-card">
+
+        <p><strong>Nombre:</strong> {{ current_user.nombre }}</p>
+
+        <p><strong>Correo:</strong> {{ current_user.correo }}</p>
+
+        {% if current_user.plan_actual %}
+
+        <p><strong>Plan actual:</strong> {{ current_user.plan_actual }}</p>
+
+        <p><strong>Vence:</strong> {{ current_user.fecha_fin_plan }}</p>
+
+        {% else %}
+
+        <p>Aún no tienes un plan activo.</p>
+
+        <a href="{{ url_for('public.planes') }}" class="btn-hero">Ver Planes</a>
+
+        {% endif %}
+
+    </div>
+
+</section>
+
+{% endblock %}

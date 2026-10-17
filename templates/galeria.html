@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="transformations reveal">
+
+    <h2>
+        TRANSFORMACIONES REALES
+    </h2>
+
+    <div class="transform-container">
+
+        <div class="transform-card reveal">
+
+            <img
+            src="{{ url_for(
+            'static',
+
+            filename=
+            'images/gallery/user1.jpg'
+            ) }}"
+
+            alt="Transformación 1">
+
+            <h3>
+                Cambio físico notable
+            </h3>
+
+            <p>
+                Disciplina + constancia +
+                entrenamiento.
+            </p>
+
+        </div>
+
+
+        <div class="transform-card reveal">
+
+            <img
+            src="{{ url_for(
+            'static',
+
+            filename=
+            'images/gallery/user2.jpg'
+            ) }}"
+
+            alt="Transformación 2">
+
+            <h3>
+                Evolución real
+            </h3>
+
+            <p>
+                Progreso medible y sostenible.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

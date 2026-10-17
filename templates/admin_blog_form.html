@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="contact-form-section reveal">
+
+    <h1>
+        {% if publicacion %}EDITAR PUBLICACIÓN{% else %}NUEVA PUBLICACIÓN{% endif %}
+    </h1>
+
+    <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <input
+        type="text"
+        name="titulo"
+        placeholder="Título"
+        value="{{ publicacion.titulo if publicacion else '' }}"
+        required>
+
+        <input
+        type="text"
+        name="resumen"
+        placeholder="Resumen corto"
+        value="{{ publicacion.resumen if publicacion else '' }}">
+
+        <textarea
+        name="contenido"
+        placeholder="Contenido completo"
+        rows="10"
+        required>{{ publicacion.contenido if publicacion else '' }}</textarea>
+
+        <button type="submit">
+            Guardar
+        </button>
+
+    </form>
+
+</section>
+
+{% endblock %}

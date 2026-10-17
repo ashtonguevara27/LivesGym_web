@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="blog-detail-section reveal">
+
+    <a href="{{ url_for('blog.blog') }}" class="blog-back">← Volver al blog</a>
+
+    <h1>{{ publicacion.titulo }}</h1>
+
+    <span class="blog-date">{{ publicacion.fecha.strftime('%d/%m/%Y') }}</span>
+
+    <div class="blog-content">{{ publicacion.contenido }}</div>
+
+</section>
+
+{% endblock %}

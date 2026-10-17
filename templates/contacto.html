@@ -11,6 +11,7 @@
     </h1>
 
     <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
 
         <input
 
@@ -52,6 +53,66 @@
         </button>
 
     </form>
+
+</section>
+
+<!-- ============================================== -->
+<!--             INFO + MAPA                       -->
+<!-- ============================================== -->
+
+<section class="contact-section">
+
+    <h2 class="reveal">
+
+        ENCUÉNTRANOS
+
+    </h2>
+
+
+    <div class="contact-container">
+
+        <div class="contact-info reveal">
+
+            <h3>
+
+                Lives Gym
+
+            </h3>
+
+            <p>
+
+                📍 Quilmaná — Cañete — Perú
+
+            </p>
+
+            <p>
+
+                📞 +51 999 999 999
+
+            </p>
+
+            <p>
+
+                ✉️ contacto@livesgym.com
+
+            </p>
+
+        </div>
+
+
+        <div class="map-container reveal">
+
+            <iframe
+
+            src="https://www.google.com/maps?q=Quilmaná+Cañete+Perú&output=embed"
+
+            loading="lazy">
+
+            </iframe>
+
+        </div>
+
+    </div>
 
 </section>
 

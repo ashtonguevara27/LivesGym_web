@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="contact-form-section reveal">
+
+    <h1>
+        CREAR CUENTA
+    </h1>
+
+    <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+        <input
+        type="text"
+        name="nombre"
+        placeholder="Nombre completo"
+        required>
+
+        <input
+        type="email"
+        name="correo"
+        placeholder="Correo"
+        required>
+
+        <input
+        type="password"
+        name="password"
+        placeholder="Contraseña"
+        required>
+
+        <button type="submit">
+            Crear cuenta
+        </button>
+
+    </form>
+
+    <p class="auth-switch">
+        ¿Ya tienes cuenta?
+        <a href="{{ url_for('auth.login') }}">Inicia sesión</a>
+    </p>
+
+</section>
+
+{% endblock %}
